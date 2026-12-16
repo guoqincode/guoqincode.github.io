@@ -46,7 +46,7 @@
           <h1>Qin Guo<span class="name-native" lang="zh-Hans">郭钦</span></h1>
           <p class="affiliation-line">The Hong Kong University of Science and Technology</p>
           <p class="advisor-line">
-            Advised by <a href="https://www.danxurgb.net/">Prof. Dan Xu</a><span class="dot-sep">·</span>Expected Graduation: June 2028
+            Advised by <a href="https://www.danxurgb.net/">Prof. Dan Xu</a>
           </p>
         </div>
 
@@ -153,11 +153,15 @@
         <!-- 1. DOWM -->
         <article class="publication" data-role="first">
           <figure class="paper-figure is-dark">
-            <button type="button" class="thumb-trigger" data-full="assets/dowm-teaser.jpg" data-caption="DOWM: Streaming execution scoring and reactive prompt switching at chunk boundaries in an interactive video world model." aria-label="Enlarge DOWM teaser figure">
-              <img src="assets/dowm-teaser.jpg" alt="DOWM closed-loop interactive video world model showing live video frame, streaming execution curve, and reactive controller" loading="eager">
+            <button type="button" class="thumb-trigger" data-video="https://guoqincode.github.io/DOWM/media/film-001.mp4" data-poster="assets/dowm-teaser.jpg" data-caption="DOWM: Closed-loop interactive video world model walkthrough (narrated HD video)." aria-label="Play full HD DOWM demo video">
+              <video class="teaser-video" src="assets/dowm-teaser.mp4" poster="assets/dowm-teaser.jpg" autoplay loop muted playsinline preload="metadata" aria-label="DOWM closed-loop interactive video world model demo"></video>
             </button>
+            <span class="media-badge" aria-hidden="true">
+              <svg width="8" height="8" viewBox="0 0 12 12" fill="currentColor"><path d="M2.5 1.8v8.4L10 6z"/></svg>
+              <span>Demo</span>
+            </span>
             <span class="zoom-hint" aria-hidden="true">
-              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg>
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="6 4 20 12 6 20 6 4"/></svg>
             </span>
           </figure>
           <div class="paper-body">
@@ -541,7 +545,7 @@
               <span class="rail-title">The Hong Kong University of Science and Technology</span>
               <span class="rail-loc">Hong Kong</span>
             </div>
-            <p class="rail-desc">Ph.D. in Computer Science<span class="dot-sep">·</span>Advisor: Prof. Dan Xu<span class="dot-sep">·</span>Expected Graduation: June 2028</p>
+            <p class="rail-desc">Ph.D. in Computer Science<span class="dot-sep">·</span>Advisor: Prof. Dan Xu</p>
           </div>
         </div>
 
@@ -661,14 +665,15 @@
     </footer>
   </main>
 
-  <!-- Figure Lightbox -->
+  <!-- Figure & Video Lightbox -->
   <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption" hidden>
     <div class="lightbox-dialog">
       <div class="lightbox-bar">
         <p class="lightbox-caption" id="lightbox-caption"></p>
-        <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close figure preview">Close</button>
+        <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close preview">Close</button>
       </div>
-      <img class="lightbox-img" id="lightbox-img" src="" alt="">
+      <img class="lightbox-img" id="lightbox-img" src="" alt="" hidden>
+      <video class="lightbox-video" id="lightbox-video" controls playsinline preload="metadata" hidden></video>
     </div>
   </div>
 
@@ -730,26 +735,56 @@
         });
       });
 
-      // Figure lightbox
+      // Respect reduced motion for inline autoplay teasers
+      if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        document.querySelectorAll('.teaser-video').forEach(function (v) {
+          v.removeAttribute('autoplay');
+          v.pause();
+        });
+      }
+
+      // Figure & video lightbox
       var lightbox = document.getElementById('lightbox');
       var lbImg = document.getElementById('lightbox-img');
+      var lbVideo = document.getElementById('lightbox-video');
       var lbCaption = document.getElementById('lightbox-caption');
       var lbClose = document.getElementById('lightbox-close');
       var lastFocus = null;
 
       function closeLightbox() {
         lightbox.hidden = true;
+        lbImg.hidden = true;
         lbImg.src = '';
+        lbVideo.pause();
+        lbVideo.hidden = true;
+        lbVideo.removeAttribute('src');
+        lbVideo.load();
         if (lastFocus) lastFocus.focus();
       }
 
       document.querySelectorAll('.thumb-trigger').forEach(function (trigger) {
         trigger.addEventListener('click', function () {
           lastFocus = trigger;
-          lbImg.src = trigger.getAttribute('data-full');
-          lbImg.alt = trigger.getAttribute('data-caption') || '';
-          lbCaption.textContent = trigger.getAttribute('data-caption') || '';
-          lightbox.hidden = false;
+          var videoSrc = trigger.getAttribute('data-video');
+          var caption = trigger.getAttribute('data-caption') || '';
+          lbCaption.textContent = caption;
+
+          if (videoSrc) {
+            lbImg.hidden = true;
+            lbImg.src = '';
+            lbVideo.poster = trigger.getAttribute('data-poster') || '';
+            lbVideo.src = videoSrc;
+            lbVideo.hidden = false;
+            lightbox.hidden = false;
+            lbVideo.play().catch(function () {});
+          } else {
+            lbVideo.pause();
+            lbVideo.hidden = true;
+            lbImg.src = trigger.getAttribute('data-full');
+            lbImg.alt = caption;
+            lbImg.hidden = false;
+            lightbox.hidden = false;
+          }
           lbClose.focus();
         });
       });
