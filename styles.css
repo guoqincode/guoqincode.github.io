@@ -24,8 +24,8 @@
   --font-kaiti: "LXGW WenKai TC", "Kaiti SC", "STKaiti", "KaiTi", "BiauKai", serif;
 
   --measure: 936px;
-  --rail-w: 162px;
-  --gutter: 24px;
+  --rail-w: 148px;
+  --gutter: 20px;
   --radius-sm: 4px;
   --radius-md: 6px;
 }
@@ -170,7 +170,7 @@ button:focus-visible {
 }
 
 .masthead {
-  padding-bottom: 24px;
+  padding-bottom: 6px;
 }
 
 .masthead-header {
@@ -368,8 +368,8 @@ h1 {
 
 /* Research Focus Strip (Swiss Rail) */
 .focus-strip {
-  margin-top: 24px;
-  padding: 16px 0 4px;
+  margin-top: 20px;
+  padding: 15px 0 2px;
   border-top: 1px solid var(--rule-light);
   display: grid;
   grid-template-columns: var(--rail-w) minmax(0, 1fr);
@@ -379,12 +379,12 @@ h1 {
 
 .focus-label {
   font-family: var(--font-mono);
-  font-size: 11px;
+  font-size: 10.8px;
   font-weight: 600;
-  letter-spacing: 0.13em;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--accent);
-  line-height: 1.45;
+  white-space: nowrap;
 }
 
 .focus-body {
@@ -410,7 +410,7 @@ h1 {
    -------------------------------------------------------------------------- */
 
 .section {
-  padding-top: 42px;
+  padding-top: 32px;
   scroll-margin-top: 68px;
 }
 
@@ -419,8 +419,8 @@ h1 {
   align-items: baseline;
   justify-content: space-between;
   gap: 16px;
-  padding-bottom: 9px;
-  margin-bottom: 22px;
+  padding-bottom: 8px;
+  margin-bottom: 18px;
   border-bottom: 1px solid var(--rule);
 }
 
@@ -907,10 +907,11 @@ h1 {
 
 .rail-left {
   font-family: var(--font-mono);
-  font-size: 12.3px;
+  font-size: 11.8px;
   color: var(--muted);
   font-variant-numeric: tabular-nums;
   line-height: 1.5;
+  white-space: nowrap;
 }
 
 .rail-left.is-accent {
