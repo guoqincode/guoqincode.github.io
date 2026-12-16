@@ -3,174 +3,765 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Guo Qin - research and project page.">
-  <title>Guo Qin</title>
+  <title>Qin Guo — HKUST</title>
+  <meta name="description" content="Qin Guo (郭钦) — Ph.D. Student in Computer Science at HKUST advised by Prof. Dan Xu. Research on coding agents for visual intelligence, reinforcement learning, and visual generative models.">
+  <link rel="canonical" href="https://guoqincode.github.io/">
+  <meta name="theme-color" content="#faf9f6">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://guoqincode.github.io/">
+  <meta property="og:title" content="Qin Guo (郭钦) — Computer Science Ph.D. Student, HKUST">
+  <meta property="og:description" content="Research on coding agents for visual intelligence, reinforcement learning, and visual generative models.">
+  <meta property="og:image" content="https://guoqincode.github.io/assets/dowm-teaser.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Libre+Baskerville:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400&text=%E9%83%AD%E9%92%A6&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
-<body>
-  <main class="page-shell">
-    <section class="profile">
-      <div class="profile-copy">
-        <h1>Guo Qin</h1>
-        <p class="intro">
-          I am a Ph.D. student in Computer Science at The Hong Kong University of Science and
-          Technology, advised by Prof. Dan Xu. My research interests include image and video
-          generation and editing, and interactive world models.
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="wordmark" href="#top">Qin Guo</a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#news">News</a>
+        <a href="#publications">Publications</a>
+        <a href="#open-source">Open Source</a>
+        <a href="#background">Background</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="page-shell">
+    <!-- ====================================================================
+         MASTHEAD & BIOGRAPHY
+         ==================================================================== -->
+    <section class="masthead" aria-label="Profile">
+      <div class="masthead-header">
+        <div>
+          <p class="eyebrow">Ph.D. Student · Computer Science · HKUST</p>
+          <h1>Qin Guo<span class="name-native" lang="zh-Hans">郭钦</span></h1>
+          <p class="affiliation-line">The Hong Kong University of Science and Technology</p>
+          <p class="advisor-line">
+            Advised by <a href="https://www.danxurgb.net/">Prof. Dan Xu</a><span class="dot-sep">·</span>Expected Graduation: June 2028
+          </p>
+        </div>
+
+        <div class="masthead-links">
+          <div class="email-list">
+            <div class="email-row">
+              <a class="email-link" href="mailto:qguoam@connect.ust.hk">qguoam@connect.ust.hk</a>
+              <button type="button" class="copy-btn" data-copy="qguoam@connect.ust.hk" aria-label="Copy HKUST email address">Copy</button>
+            </div>
+            <div class="email-row">
+              <a class="email-link" href="mailto:qguoxdu@gmail.com">qguoxdu@gmail.com</a>
+              <button type="button" class="copy-btn" data-copy="qguoxdu@gmail.com" aria-label="Copy Gmail address">Copy</button>
+            </div>
+          </div>
+          <nav class="profile-links" aria-label="Academic profiles">
+            <a href="https://scholar.google.com/citations?user=HMn_64gAAAAJ">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 2 9l10 6 10-6-10-6Z"/><path d="M6 11.5V17c0 1.7 2.7 3 6 3s6-1.3 6-3v-5.5"/></svg>
+              <span>Google Scholar</span>
+            </a>
+            <a href="https://github.com/guoqincode">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-4.5 1.4-4.5-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>
+              <span>GitHub</span>
+            </a>
+          </nav>
+        </div>
+      </div>
+
+      <hr class="double-rule" aria-hidden="true">
+
+      <div class="bio">
+        <p>
+          I am a Ph.D. student in Computer Science at The Hong Kong University of Science and Technology (HKUST),
+          advised by <a href="https://www.danxurgb.net/">Prof. Dan Xu</a>. My research focuses on
+          <strong>coding agents for visual intelligence</strong>, <strong>reinforcement learning</strong>,
+          and <strong>visual generative models</strong>.
         </p>
         <p>
-          Before joining HKUST, I received my M.S. from Peking University, advised by Prof.
-          Yuesheng Zhu, and my B.Eng. from Xidian University.
+          Previously, I received my M.S. in Computer Science from Peking University (advised by Prof. Yuesheng Zhu)
+          and my B.Eng. in Information Security from Xidian University. I have also conducted research internships at
+          Meituan, Alibaba DAMO Academy, Pika Labs, IDEA Research, and Horizon Robotics.
         </p>
-        <nav class="links" aria-label="Profile links">
-          <a href="mailto:qguoam@connect.ust.hk">Email</a>
-          <a href="https://scholar.google.com/citations?user=HMn_64gAAAAJ&hl=zh-CN">Google Scholar</a>
-          <a href="https://github.com/guoqincode">GitHub</a>
-        </nav>
+      </div>
+
+      <div class="focus-strip">
+        <div class="focus-label">Research<br>Interests</div>
+        <div class="focus-body">
+          <p class="focus-primary">Coding Agents for Visual Intelligence<span class="dot-sep">·</span>Reinforcement Learning<span class="dot-sep">·</span>Visual Generative Models</p>
+        </div>
       </div>
     </section>
 
-    <section class="section">
-      <h2>News</h2>
+    <!-- ====================================================================
+         NEWS
+         ==================================================================== -->
+    <section id="news" class="section" aria-labelledby="news-heading">
+      <div class="section-header">
+        <h2 id="news-heading" class="section-title">News</h2>
+      </div>
       <ul class="news-list">
-        <li><time>2026</time><span><em>UniGP</em> has been accepted to ECCV 2026.</span></li>
-        <li><time>2026</time><span><em>WildActor</em> has been accepted to ICML 2026.</span></li>
-        <li><time>2026</time><span><em>IMAGGarment+</em> has been accepted to AAAI 2026 as an oral presentation.</span></li>
-        <li><time>2025</time><span><em>UniMC</em> and <em>Long-Term Talking Face Generation</em> appeared at ICML 2025.</span></li>
-        <li><time>2024</time><span><em>Focus on Your Instruction</em> appeared at CVPR 2024.</span></li>
+        <li>
+          <span class="news-date">2026.11</span>
+          <span class="news-text">Released <a href="https://guoqincode.github.io/DOWM/"><em>DOWM</em></a>, a proactive chunk-level assistant coupling streaming execution feedback with reactive control for interactive video world models.</span>
+        </li>
+        <li>
+          <span class="news-date">2026</span>
+          <span class="news-text"><a href="StitchEdit/"><em>StitchEdit</em></a> has been accepted to <strong>NeurIPS 2026</strong>.</span>
+        </li>
+        <li>
+          <span class="news-date">2026</span>
+          <span class="news-text"><a href="UniGP/"><em>UniGP</em></a> has been accepted to <strong>ECCV 2026</strong>.</span>
+        </li>
+        <li>
+          <span class="news-date">2026</span>
+          <span class="news-text"><a href="https://wildactor.github.io/"><em>WildActor</em></a> has been accepted to <strong>ICML 2026</strong>.</span>
+        </li>
+        <li>
+          <span class="news-date">2026</span>
+          <span class="news-text"><a href="https://ojs.aaai.org/index.php/AAAI/article/view/38203"><em>IMAGGarment+</em></a> has been accepted to <strong>AAAI 2026</strong> as an <span class="news-oral">Oral</span> presentation.</span>
+        </li>
+        <li>
+          <span class="news-date">2025</span>
+          <span class="news-text"><a href="https://proceedings.mlr.press/v267/guo25s.html"><em>UniMC</em></a> and <a href="https://proceedings.mlr.press/v267/shen25g.html"><em>Long-Term TalkingFace Generation</em></a> appeared at <strong>ICML 2025</strong>.</span>
+        </li>
+        <li>
+          <span class="news-date">2024</span>
+          <span class="news-text"><a href="https://arxiv.org/abs/2312.10113"><em>Focus on Your Instruction</em></a> (<strong>CVPR 2024</strong>) and <a href="https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/3028_ECCV_2024_paper.php"><em>AddMe</em></a> (<strong>ECCV 2024</strong>) appeared.</span>
+        </li>
       </ul>
     </section>
 
-    <section class="section">
-      <h2>Publications</h2>
+    <!-- ====================================================================
+         PUBLICATIONS & PREPRINTS
+         ==================================================================== -->
+    <section id="publications" class="section" aria-labelledby="publications-heading">
+      <div class="section-header">
+        <h2 id="publications-heading" class="section-title">Publications &amp; Preprints</h2>
+        <div class="pub-filters" role="group" aria-label="Filter publications">
+          <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">All (10)</button>
+          <button type="button" class="filter-btn" data-filter="first" aria-pressed="false">First-Author (6)</button>
+        </div>
+      </div>
 
-      <article class="publication">
-        <div class="paper-thumb">
-          <a href="UniGP/"><img src="assets/unigp-teaser.png" alt="UniGP teaser"></a>
-        </div>
-        <div class="paper-body">
-          <h3><a href="UniGP/">UniGP: Taming Diffusion Transformer for Prior-Preserved Unified Generation and Perception</a></h3>
-          <p class="authors">
-            <strong>Qin Guo</strong>, Hao Luo, Dongxu Yue, Weixuan Jin, Xiao Fu,
-            Fan Wang, Dan Xu
-          </p>
-          <p class="venue"><span class="badge">ECCV 2026</span></p>
-          <p>
-            A prior-preserved diffusion transformer framework for unified controllable generation,
-            dense perception, and joint RGB-depth-normal generation.
-          </p>
-        </div>
-      </article>
+      <div class="pub-list">
+        <!-- 1. DOWM -->
+        <article class="publication" data-role="first">
+          <figure class="paper-figure is-dark">
+            <button type="button" class="thumb-trigger" data-full="assets/dowm-teaser.jpg" data-caption="DOWM: Streaming execution scoring and reactive prompt switching at chunk boundaries in an interactive video world model." aria-label="Enlarge DOWM teaser figure">
+              <img src="assets/dowm-teaser.jpg" alt="DOWM closed-loop interactive video world model showing live video frame, streaming execution curve, and reactive controller" loading="eager">
+            </button>
+            <span class="zoom-hint" aria-hidden="true">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg>
+            </span>
+          </figure>
+          <div class="paper-body">
+            <div class="venue-row">
+              <span class="venue-tag is-preprint">Preprint 2026</span>
+              <span class="venue-note">Interactive Video World Models</span>
+            </div>
+            <h3 class="paper-title">
+              <a href="https://guoqincode.github.io/DOWM/">DOWM: A Dot for Interactive Video World Models — Streaming Execution Feedback and Reactive Control</a>
+            </h3>
+            <p class="paper-authors">
+              <span class="me">Qin&nbsp;Guo</span>, Tianyu&nbsp;Yang, Hongyu&nbsp;Liu, Sijie&nbsp;Zhao, Chun&nbsp;Wang, Yong&nbsp;Zhang, Xiaoming&nbsp;Wei, Dan&nbsp;Xu
+            </p>
+            <p class="paper-summary">
+              A proactive chunk-level assistant pairing a 142 ms streaming execution scorer with a reactive controller and Exec-GRPO alignment, trained on ControlRoll for autonomous multi-step plans and live user interventions.
+            </p>
+            <div class="paper-links">
+              <a class="link-chip is-primary" href="https://guoqincode.github.io/DOWM/">Project Page</a>
+              <a class="link-chip" href="https://guoqincode.github.io/DOWM/paper.pdf">Paper (PDF)</a>
+              <button type="button" class="link-chip bib-toggle" aria-expanded="false" aria-controls="bib-dowm">BibTeX</button>
+            </div>
+            <div class="bibtex-drawer" id="bib-dowm" hidden>
+              <button type="button" class="copy-btn bibtex-copy" data-copy-target="bib-dowm-code">Copy</button>
+              <pre id="bib-dowm-code">@article{guo2026dowm,
+  title   = {A Dot for Interactive Video World Models: Streaming Execution Feedback and Reactive Control},
+  author  = {Guo, Qin and Yang, Tianyu and Liu, Hongyu and Zhao, Sijie and Wang, Chun and Zhang, Yong and Wei, Xiaoming and Xu, Dan},
+  journal = {Preprint},
+  year    = {2026}
+}</pre>
+            </div>
+          </div>
+        </article>
 
-      <article class="publication">
-        <div class="paper-thumb">
-          <img src="assets/wildactor-teaser.png" alt="WildActor teaser">
-        </div>
-        <div class="paper-body">
-          <h3>WildActor: Unconstrained Identity-Preserving Video Generation</h3>
-          <p class="authors">
-            <strong>Qin Guo</strong>, Tianyu Yang, Xuanhua He, Fei Shen, Yong Zhang,
-            Zhuoliang Kang, Xiaoming Wei, Dan Xu
-          </p>
-          <p class="venue"><span class="badge">ICML 2026</span></p>
-          <p>
-            Unconstrained video generation with identity preservation for wild actor settings.
-          </p>
-        </div>
-      </article>
+        <!-- 2. StitchEdit -->
+        <article class="publication" data-role="first">
+          <figure class="paper-figure">
+            <button type="button" class="thumb-trigger" data-full="assets/stitchedit-teaser.png" data-caption="StitchEdit: Depth-consistent spatial image editing via per-layer gradient probing and selective fine-tuning." aria-label="Enlarge StitchEdit teaser figure">
+              <img src="assets/stitchedit-teaser.png" alt="StitchEdit spatial image editing results and method overview" loading="eager">
+            </button>
+            <span class="zoom-hint" aria-hidden="true">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg>
+            </span>
+          </figure>
+          <div class="paper-body">
+            <div class="venue-row">
+              <span class="venue-tag">NeurIPS 2026</span>
+            </div>
+            <h3 class="paper-title">
+              <a href="StitchEdit/">StitchEdit: Stitching Depth Priors into Image Editors via Per-Layer Gradient Probing</a>
+            </h3>
+            <p class="paper-authors">
+              <span class="me">Qin&nbsp;Guo</span>, Dan&nbsp;Xu
+            </p>
+            <p class="paper-summary">
+              Transfers a diffusion model’s geometric depth priors into spatial image editors by diagnosing layer-wise gradient alignment and selectively pruning conflicting late-layer updates.
+            </p>
+            <div class="paper-links">
+              <a class="link-chip is-primary" href="StitchEdit/">Project Page</a>
+              <a class="link-chip" href="https://arxiv.org/abs/2611.07922">arXiv</a>
+              <a class="link-chip" href="https://openreview.net/forum?id=Q7G74v5nSs">OpenReview</a>
+              <button type="button" class="link-chip bib-toggle" aria-expanded="false" aria-controls="bib-stitchedit">BibTeX</button>
+            </div>
+            <div class="bibtex-drawer" id="bib-stitchedit" hidden>
+              <button type="button" class="copy-btn bibtex-copy" data-copy-target="bib-stitchedit-code">Copy</button>
+              <pre id="bib-stitchedit-code">@inproceedings{guo2026stitchedit,
+  title     = {StitchEdit: Stitching Depth Priors into Image Editors via Per-Layer Gradient Probing},
+  author    = {Guo, Qin and Xu, Dan},
+  booktitle = {Advances in Neural Information Processing Systems (NeurIPS)},
+  year      = {2026}
+}</pre>
+            </div>
+          </div>
+        </article>
 
-      <article class="publication">
-        <div class="paper-thumb">
-          <img src="assets/unimc-teaser.png" alt="UniMC teaser">
-        </div>
-        <div class="paper-body">
-          <h3>UniMC: Taming Diffusion Transformer for Unified Keypoint-Guided Multi-Class Image Generation</h3>
-          <p class="authors">
-            <strong>Qin Guo</strong>, Ailing Zeng, Dongxu Yue, Ceyuan Yang, Yang Cao,
-            Hanzhong Guo, Fei Shen, Wei Liu, Xihui Liu, Dan Xu
-          </p>
-          <p class="venue"><span class="badge">ICML 2025</span></p>
-          <p>
-            A unified diffusion transformer framework for keypoint-guided multi-class image generation.
-          </p>
-        </div>
-      </article>
+        <!-- 3. UniGP -->
+        <article class="publication" data-role="first">
+          <figure class="paper-figure">
+            <button type="button" class="thumb-trigger" data-full="assets/unigp-teaser.png" data-caption="UniGP: Prior-preserved unified generation, dense perception, and joint RGB–depth–normal synthesis." aria-label="Enlarge UniGP teaser figure">
+              <img src="assets/unigp-teaser.png" alt="UniGP teaser showing joint RGB-depth-normal generation, dense perception, and any-condition generation" loading="lazy">
+            </button>
+            <span class="zoom-hint" aria-hidden="true">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg>
+            </span>
+          </figure>
+          <div class="paper-body">
+            <div class="venue-row">
+              <span class="venue-tag">ECCV 2026</span>
+            </div>
+            <h3 class="paper-title">
+              <a href="UniGP/">UniGP: Taming Diffusion Transformer for Prior-Preserved Unified Generation and Perception</a>
+            </h3>
+            <p class="paper-authors">
+              <span class="me">Qin&nbsp;Guo</span>, Hao&nbsp;Luo, Dongxu&nbsp;Yue, Weixuan&nbsp;Jin, Xiao&nbsp;Fu, Fan&nbsp;Wang, Dan&nbsp;Xu
+            </p>
+            <p class="paper-summary">
+              A prior-preserved diffusion transformer framework unifying any-condition image generation, dense depth and surface-normal estimation, and joint RGB–depth–normal synthesis.
+            </p>
+            <div class="paper-links">
+              <a class="link-chip is-primary" href="UniGP/">Project Page</a>
+              <a class="link-chip" href="https://arxiv.org/abs/2606.30332">arXiv</a>
+              <a class="link-chip" href="https://github.com/guoqincode/UniGP">Code</a>
+              <button type="button" class="link-chip bib-toggle" aria-expanded="false" aria-controls="bib-unigp">BibTeX</button>
+            </div>
+            <div class="bibtex-drawer" id="bib-unigp" hidden>
+              <button type="button" class="copy-btn bibtex-copy" data-copy-target="bib-unigp-code">Copy</button>
+              <pre id="bib-unigp-code">@inproceedings{guo2026unigp,
+  title     = {UniGP: Taming Diffusion Transformer for Prior-Preserved Unified Generation and Perception},
+  author    = {Guo, Qin and Luo, Hao and Yue, Dongxu and Jin, Weixuan and Fu, Xiao and Wang, Fan and Xu, Dan},
+  booktitle = {European Conference on Computer Vision (ECCV)},
+  year      = {2026}
+}</pre>
+            </div>
+          </div>
+        </article>
 
-      <article class="publication">
-        <div class="paper-thumb">
-          <img src="assets/foi-teaser.png" alt="Focus on Your Instruction teaser">
-        </div>
-        <div class="paper-body">
-          <h3>Focus on Your Instruction: Fine-grained and Multi-instruction Image Editing by Attention Modulation</h3>
-          <p class="authors"><strong>Qin Guo</strong>, Tianwei Lin</p>
-          <p class="venue"><span class="badge">CVPR 2024</span></p>
-          <p>
-            Fine-grained and multi-instruction image editing by modulating attention according to user instructions.
-          </p>
-        </div>
-      </article>
+        <!-- 4. WildActor -->
+        <article class="publication" data-role="first">
+          <figure class="paper-figure">
+            <button type="button" class="thumb-trigger" data-full="assets/wildactor-teaser.png" data-caption="WildActor: Unconstrained identity-preserving video generation from canonical or arbitrary sparse views." aria-label="Enlarge WildActor teaser figure">
+              <img src="assets/wildactor-teaser.png" alt="WildActor canonical three-view and sparse-view identity-preserving video generation" loading="lazy">
+            </button>
+            <span class="zoom-hint" aria-hidden="true">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg>
+            </span>
+          </figure>
+          <div class="paper-body">
+            <div class="venue-row">
+              <span class="venue-tag">ICML 2026</span>
+            </div>
+            <h3 class="paper-title">
+              <a href="https://wildactor.github.io/">WildActor: Unconstrained Identity-Preserving Video Generation</a>
+            </h3>
+            <p class="paper-authors">
+              <span class="me">Qin&nbsp;Guo</span>, Tianyu&nbsp;Yang, Xuanhua&nbsp;He, Fei&nbsp;Shen, Yong&nbsp;Zhang, Zhuoliang&nbsp;Kang, Xiaoming&nbsp;Wei, Dan&nbsp;Xu
+            </p>
+            <p class="paper-summary">
+              Unconstrained identity-preserving video generation maintaining subject fidelity across canonical and arbitrary sparse views under complex camera motion and scene dynamics.
+            </p>
+            <div class="paper-links">
+              <a class="link-chip is-primary" href="https://wildactor.github.io/">Project Page</a>
+              <a class="link-chip" href="https://arxiv.org/abs/2603.00586">arXiv</a>
+              <a class="link-chip" href="https://github.com/WildActor/WildActor">Code</a>
+              <button type="button" class="link-chip bib-toggle" aria-expanded="false" aria-controls="bib-wildactor">BibTeX</button>
+            </div>
+            <div class="bibtex-drawer" id="bib-wildactor" hidden>
+              <button type="button" class="copy-btn bibtex-copy" data-copy-target="bib-wildactor-code">Copy</button>
+              <pre id="bib-wildactor-code">@inproceedings{guo2026wildactor,
+  title     = {WildActor: Unconstrained Identity-Preserving Video Generation},
+  author    = {Guo, Qin and Yang, Tianyu and He, Xuanhua and Shen, Fei and Zhang, Yong and Kang, Zhuoliang and Wei, Xiaoming and Xu, Dan},
+  booktitle = {International Conference on Machine Learning (ICML)},
+  year      = {2026}
+}</pre>
+            </div>
+          </div>
+        </article>
 
-      <div class="compact-list">
-        <p>
-          <strong>IMAGGarment+: Efficient Attribute-Wise Diffusion for Garment Generation.</strong>
-          Jian Yu, Fei Shen, Cong Wang, Yanpeng Sun, Hao Tang, <strong>Qin Guo</strong>, Xiaoyu Du.
-          AAAI 2026 Oral.
-        </p>
-        <p>
-          <strong>ChatFace: Chat-Guided Real Face Editing via Diffusion Latent Space Manipulation.</strong>
-          Dongxu Yue, <strong>Qin Guo</strong>, Munan Ning, Jiaxi Cui, Yuesheng Zhu, Li Yuan. arXiv 2023.
-        </p>
-        <p>
-          <strong>AddMe: Zero-shot Group-photo Synthesis by Inserting People into Scenes.</strong>
-          Dongxu Yue, Maomao Li, Yunfei Liu, Ailing Zeng, Tianyu Yang, <strong>Qin Guo</strong>, Yu Li. ECCV 2024.
-        </p>
-        <p>
-          <strong>Long-Term Talking Face Generation via Motion-Prior Conditional Diffusion Model.</strong>
-          Fei Shen, Cong Wang, Junyao Gao, <strong>Qin Guo</strong>, Jisheng Dang, Jinhui Tang, Tat-Seng Chua.
-          ICML 2025.
-        </p>
+        <!-- 5. UniMC -->
+        <article class="publication" data-role="first">
+          <figure class="paper-figure">
+            <button type="button" class="thumb-trigger" data-full="assets/unimc-teaser.png" data-caption="UniMC: Unified keypoint-guided multi-class image generation with Diffusion Transformers." aria-label="Enlarge UniMC teaser figure">
+              <img src="assets/unimc-teaser.png" alt="UniMC unified keypoint-guided multi-class image generation teaser" loading="lazy">
+            </button>
+            <span class="zoom-hint" aria-hidden="true">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg>
+            </span>
+          </figure>
+          <div class="paper-body">
+            <div class="venue-row">
+              <span class="venue-tag">ICML 2025</span>
+            </div>
+            <h3 class="paper-title">
+              <a href="https://proceedings.mlr.press/v267/guo25s.html">UniMC: Taming Diffusion Transformer for Unified Keypoint-Guided Multi-Class Image Generation</a>
+            </h3>
+            <p class="paper-authors">
+              <span class="me">Qin&nbsp;Guo</span>, Ailing&nbsp;Zeng, Dongxu&nbsp;Yue, Ceyuan&nbsp;Yang, Yang&nbsp;Cao, Hanzhong&nbsp;Guo, Fei&nbsp;Shen, Wei&nbsp;Liu, Xihui&nbsp;Liu, Dan&nbsp;Xu
+            </p>
+            <p class="paper-summary">
+              A unified diffusion transformer framework enabling precise keypoint-guided controllable image synthesis across humans, animals, and multi-entity interactive scenes.
+            </p>
+            <div class="paper-links">
+              <a class="link-chip is-primary" href="https://proceedings.mlr.press/v267/guo25s.html">Paper</a>
+              <a class="link-chip" href="https://arxiv.org/abs/2507.02713">arXiv</a>
+              <button type="button" class="link-chip bib-toggle" aria-expanded="false" aria-controls="bib-unimc">BibTeX</button>
+            </div>
+            <div class="bibtex-drawer" id="bib-unimc" hidden>
+              <button type="button" class="copy-btn bibtex-copy" data-copy-target="bib-unimc-code">Copy</button>
+              <pre id="bib-unimc-code">@inproceedings{guo2025unimc,
+  title     = {UniMC: Taming Diffusion Transformer for Unified Keypoint-Guided Multi-Class Image Generation},
+  author    = {Guo, Qin and Zeng, Ailing and Yue, Dongxu and Yang, Ceyuan and Cao, Yang and Guo, Hanzhong and Shen, Fei and Liu, Wei and Liu, Xihui and Xu, Dan},
+  booktitle = {International Conference on Machine Learning (ICML)},
+  year      = {2025}
+}</pre>
+            </div>
+          </div>
+        </article>
+
+        <!-- 6. Focus on Your Instruction -->
+        <article class="publication" data-role="first">
+          <figure class="paper-figure">
+            <button type="button" class="thumb-trigger" data-full="assets/foi-teaser.png" data-caption="Focus on Your Instruction: Fine-grained and multi-instruction image editing by attention modulation." aria-label="Enlarge Focus on Your Instruction teaser figure">
+              <img src="assets/foi-teaser.png" alt="Focus on Your Instruction fine-grained image editing teaser" loading="lazy">
+            </button>
+            <span class="zoom-hint" aria-hidden="true">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg>
+            </span>
+          </figure>
+          <div class="paper-body">
+            <div class="venue-row">
+              <span class="venue-tag">CVPR 2024</span>
+            </div>
+            <h3 class="paper-title">
+              <a href="https://arxiv.org/abs/2312.10113">Focus on Your Instruction: Fine-grained and Multi-instruction Image Editing by Attention Modulation</a>
+            </h3>
+            <p class="paper-authors">
+              <span class="me">Qin&nbsp;Guo</span>, Tianwei&nbsp;Lin
+            </p>
+            <p class="paper-summary">
+              Training-free attention modulation isolating target edit regions and disentangling sequential instructions for accurate fine-grained image editing.
+            </p>
+            <div class="paper-links">
+              <a class="link-chip is-primary" href="https://arxiv.org/abs/2312.10113">arXiv</a>
+              <a class="link-chip" href="https://github.com/guoqincode/Focus-on-Your-Instruction">Code</a>
+              <button type="button" class="link-chip bib-toggle" aria-expanded="false" aria-controls="bib-foi">BibTeX</button>
+            </div>
+            <div class="bibtex-drawer" id="bib-foi" hidden>
+              <button type="button" class="copy-btn bibtex-copy" data-copy-target="bib-foi-code">Copy</button>
+              <pre id="bib-foi-code">@inproceedings{guo2024focus,
+  title     = {Focus on Your Instruction: Fine-grained and Multi-instruction Image Editing by Attention Modulation},
+  author    = {Guo, Qin and Lin, Tianwei},
+  booktitle = {IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+  year      = {2024}
+}</pre>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Co-Authored Publications -->
+      <div class="sub-block" id="coauthored-block" data-role="coauthor">
+        <h3 class="sub-heading">Co-Authored Publications</h3>
+        <div class="coauthored-list">
+          <article class="coauthored-item">
+            <div class="coauthored-rail">
+              <span class="coauthored-venue">AAAI 2026</span>
+              <span class="coauthored-award">Oral Presentation</span>
+            </div>
+            <div>
+              <h4 class="coauthored-title">
+                <a href="https://ojs.aaai.org/index.php/AAAI/article/view/38203">IMAGGarment+: Efficient Attribute-Wise Diffusion for Garment Generation</a>
+              </h4>
+              <p class="coauthored-authors">
+                Jian Yu, Fei Shen, Cong Wang, Yanpeng Sun, Hao Tang, <span class="me">Qin Guo</span>, Xiaoyu Du
+              </p>
+              <div class="coauthored-links">
+                <a href="https://ojs.aaai.org/index.php/AAAI/article/view/38203">Paper</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="coauthored-item">
+            <div class="coauthored-rail">
+              <span class="coauthored-venue">ICML 2025</span>
+            </div>
+            <div>
+              <h4 class="coauthored-title">
+                <a href="https://proceedings.mlr.press/v267/shen25g.html">Long-Term TalkingFace Generation via Motion-Prior Conditional Diffusion Model</a>
+              </h4>
+              <p class="coauthored-authors">
+                Fei Shen, Cong Wang, Junyao Gao, <span class="me">Qin Guo</span>, Jisheng Dang, Jinhui Tang, Tat-Seng Chua
+              </p>
+              <div class="coauthored-links">
+                <a href="https://proceedings.mlr.press/v267/shen25g.html">Paper</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="coauthored-item">
+            <div class="coauthored-rail">
+              <span class="coauthored-venue">ECCV 2024</span>
+            </div>
+            <div>
+              <h4 class="coauthored-title">
+                <a href="https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/3028_ECCV_2024_paper.php">AddMe: Zero-shot Group-photo Synthesis by Inserting People into Scenes</a>
+              </h4>
+              <p class="coauthored-authors">
+                Dongxu Yue, Maomao Li, Yunfei Liu, Ailing Zeng, Tianyu Yang, <span class="me">Qin Guo</span>, Yu Li
+              </p>
+              <div class="coauthored-links">
+                <a href="https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/3028_ECCV_2024_paper.php">Paper</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="coauthored-item">
+            <div class="coauthored-rail">
+              <span class="coauthored-venue">arXiv 2023</span>
+            </div>
+            <div>
+              <h4 class="coauthored-title">
+                <a href="https://arxiv.org/abs/2305.14742">ChatFace: Chat-Guided Real Face Editing via Diffusion Latent Space Manipulation</a>
+              </h4>
+              <p class="coauthored-authors">
+                Dongxu Yue, <span class="me">Qin Guo</span>, Munan Ning, Jiaxi Cui, Yuesheng Zhu, Li Yuan
+              </p>
+              <div class="coauthored-links">
+                <a href="https://arxiv.org/abs/2305.14742">arXiv</a>
+              </div>
+            </div>
+          </article>
+        </div>
       </div>
     </section>
 
-    <section class="section">
-      <h2>Open-source Projects</h2>
-      <div class="project-list">
-        <a class="project-row" href="https://github.com/guoqincode/UniGP">
-          <span class="project-title">UniGP</span>
-          <img src="https://img.shields.io/github/stars/guoqincode/UniGP?style=social" alt="GitHub stars for UniGP">
-        </a>
-        <a class="project-row" href="https://github.com/guoqincode/Open-AnimateAnyone">
-          <span class="project-title">Open-AnimateAnyone</span>
-          <img src="https://img.shields.io/github/stars/guoqincode/Open-AnimateAnyone?style=social" alt="GitHub stars for Open-AnimateAnyone">
-        </a>
-        <a class="project-row" href="https://github.com/guoqincode/DiT-Visualization">
-          <span class="project-title">DiT-Visualization</span>
-          <img src="https://img.shields.io/github/stars/guoqincode/DiT-Visualization?style=social" alt="GitHub stars for DiT-Visualization">
-        </a>
+    <!-- ====================================================================
+         OPEN-SOURCE SOFTWARE
+         ==================================================================== -->
+    <section id="open-source" class="section" aria-labelledby="opensource-heading">
+      <div class="section-header">
+        <h2 id="opensource-heading" class="section-title">Open-Source Software</h2>
+        <span class="section-meta">3.2k+ combined GitHub stars</span>
+      </div>
+      <div class="rail-list">
+        <div class="rail-item">
+          <div class="rail-left is-accent">2.9k+ stars</div>
+          <div class="rail-right">
+            <div class="rail-head">
+              <span class="rail-title"><a href="https://github.com/guoqincode/Open-AnimateAnyone">Open-AnimateAnyone</a></span>
+              <a class="rail-ext" href="https://github.com/guoqincode/Open-AnimateAnyone">GitHub ↗</a>
+            </div>
+            <p class="rail-desc">First unofficial open-source implementation of <em>Animate Anyone</em> for controllable character animation.</p>
+          </div>
+        </div>
+
+        <div class="rail-item">
+          <div class="rail-left is-accent">230+ stars</div>
+          <div class="rail-right">
+            <div class="rail-head">
+              <span class="rail-title"><a href="https://github.com/guoqincode/DiT-Visualization">DiT-Visualization</a></span>
+              <a class="rail-ext" href="https://github.com/guoqincode/DiT-Visualization">GitHub ↗</a>
+            </div>
+            <p class="rail-desc">Toolkit for inspecting Diffusion Transformer self-attention representations and spatiotemporal redundancy.</p>
+          </div>
+        </div>
+
+        <div class="rail-item">
+          <div class="rail-left is-accent">110+ stars</div>
+          <div class="rail-right">
+            <div class="rail-head">
+              <span class="rail-title"><a href="https://github.com/guoqincode/Focus-on-Your-Instruction">Focus-on-Your-Instruction</a></span>
+              <a class="rail-ext" href="https://github.com/guoqincode/Focus-on-Your-Instruction">GitHub ↗</a>
+            </div>
+            <p class="rail-desc">Official implementation of <em>Focus on Your Instruction</em> (CVPR 2024) for fine-grained image editing.</p>
+          </div>
+        </div>
+
+        <div class="rail-item">
+          <div class="rail-left">Official Code</div>
+          <div class="rail-right">
+            <div class="rail-head">
+              <span class="rail-title"><a href="https://github.com/guoqincode/UniGP">UniGP</a></span>
+              <a class="rail-ext" href="https://github.com/guoqincode/UniGP">GitHub ↗</a>
+            </div>
+            <p class="rail-desc">Official implementation of <em>UniGP</em> (ECCV 2026) for prior-preserved unified generation and dense perception.</p>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section class="section">
-      <h2>Education</h2>
-      <div class="timeline">
-        <p><span>2025 - Present</span> Ph.D. student in Computer Science, The Hong Kong University of Science and Technology. Advisor: Prof. Dan Xu.</p>
-        <p><span>2022 - 2025</span> M.S. in Computer Science, Peking University. Advisor: Prof. Yuesheng Zhu.</p>
-        <p><span>2018 - 2022</span> B.Eng. in Information Security, Xidian University.</p>
+    <!-- ====================================================================
+         EDUCATION
+         ==================================================================== -->
+    <section id="background" class="section" aria-labelledby="education-heading">
+      <div class="section-header">
+        <h2 id="education-heading" class="section-title">Education</h2>
+      </div>
+      <div class="rail-list">
+        <div class="rail-item">
+          <div class="rail-left">2025 – Present</div>
+          <div class="rail-right">
+            <div class="rail-head">
+              <span class="rail-title">The Hong Kong University of Science and Technology</span>
+              <span class="rail-loc">Hong Kong</span>
+            </div>
+            <p class="rail-desc">Ph.D. in Computer Science<span class="dot-sep">·</span>Advisor: Prof. Dan Xu<span class="dot-sep">·</span>Expected Graduation: June 2028</p>
+          </div>
+        </div>
+
+        <div class="rail-item">
+          <div class="rail-left">2022 – 2025</div>
+          <div class="rail-right">
+            <div class="rail-head">
+              <span class="rail-title">Peking University</span>
+              <span class="rail-loc">Shenzhen, China</span>
+            </div>
+            <p class="rail-desc">M.S. in Computer Science<span class="dot-sep">·</span>Advisor: Prof. Yuesheng Zhu</p>
+          </div>
+        </div>
+
+        <div class="rail-item">
+          <div class="rail-left">2018 – 2022</div>
+          <div class="rail-right">
+            <div class="rail-head">
+              <span class="rail-title">Xidian University</span>
+              <span class="rail-loc">Xi’an, China</span>
+            </div>
+            <p class="rail-desc">B.Eng. in Information Security</p>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section class="section">
-      <h2>Experience & Service</h2>
-      <div class="timeline">
-        <p><span>2025 - 2026</span> Research Intern, Meituan.</p>
-        <p><span>2024 - 2025</span> Research Intern, Alibaba DAMO Academy.</p>
-        <p><span>2024</span> Research Intern, Pika Labs.</p>
-        <p><span>Service</span> Reviewer for ECCV, NeurIPS, CVPR, ICCV, ICML, and ICLR.</p>
+    <!-- ====================================================================
+         RESEARCH EXPERIENCE
+         ==================================================================== -->
+    <section class="section" aria-labelledby="experience-heading">
+      <div class="section-header">
+        <h2 id="experience-heading" class="section-title">Research Experience</h2>
+      </div>
+      <div class="rail-list">
+        <div class="rail-item">
+          <div class="rail-left">Aug 2025 – Present</div>
+          <div class="rail-right">
+            <div class="rail-head">
+              <span class="rail-title">Meituan</span>
+              <span class="rail-role">Research Intern</span>
+            </div>
+            <p class="rail-desc">Interactive video world models with streaming RL alignment (<em>DOWM</em>) and identity-preserving video generation (<em>WildActor</em>, ICML 2026).</p>
+          </div>
+        </div>
+
+        <div class="rail-item">
+          <div class="rail-left">Jun 2024 – Jun 2025</div>
+          <div class="rail-right">
+            <div class="rail-head">
+              <span class="rail-title">Alibaba DAMO Academy</span>
+              <span class="rail-role">Research Intern</span>
+            </div>
+            <p class="rail-desc">Diffusion transformers for unified generation and dense perception (<em>UniGP</em>, ECCV 2026).</p>
+          </div>
+        </div>
+
+        <div class="rail-item">
+          <div class="rail-left">Apr 2024 – Jun 2024</div>
+          <div class="rail-right">
+            <div class="rail-head">
+              <span class="rail-title">Pika Labs</span>
+              <span class="rail-role">Research Intern</span>
+            </div>
+            <p class="rail-desc">Controllable video generation.</p>
+          </div>
+        </div>
+
+        <div class="rail-item">
+          <div class="rail-left">Jan 2024 – Apr 2024</div>
+          <div class="rail-right">
+            <div class="rail-head">
+              <span class="rail-title">IDEA Research</span>
+              <span class="rail-role">Research Intern</span>
+            </div>
+            <p class="rail-desc">Unified keypoint-guided controllable image and video generation (<em>UniMC</em>, ICML 2025).</p>
+          </div>
+        </div>
+
+        <div class="rail-item">
+          <div class="rail-left">May 2023 – Dec 2023</div>
+          <div class="rail-right">
+            <div class="rail-head">
+              <span class="rail-title">Horizon Robotics</span>
+              <span class="rail-role">Research Intern</span>
+            </div>
+            <p class="rail-desc">Instruction-guided image editing (<em>Focus on Your Instruction</em>, CVPR 2024) and world models.</p>
+          </div>
+        </div>
       </div>
     </section>
 
+    <!-- ====================================================================
+         ACADEMIC SERVICE
+         ==================================================================== -->
+    <section class="section" aria-labelledby="service-heading">
+      <div class="section-header">
+        <h2 id="service-heading" class="section-title">Academic Service</h2>
+      </div>
+      <div class="rail-list">
+        <div class="rail-item">
+          <div class="rail-left">Peer Review</div>
+          <div class="rail-right">
+            <p class="rail-desc" style="margin-top:0">
+              Conference Reviewer for <strong>NeurIPS</strong> (2024–2026), <strong>CVPR</strong> (2025, 2026),
+              <strong>ICCV</strong> (2025), <strong>ECCV</strong> (2024, 2026), <strong>ICML</strong> (2026),
+              and <strong>ICLR</strong> (2026, 2027).
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <span>© 2026 Qin Guo · The Hong Kong University of Science and Technology</span>
+      <span>Last updated December 2026<span class="dot-sep">·</span><a href="#top">Back to top ↑</a></span>
+    </footer>
   </main>
+
+  <!-- Figure Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption" hidden>
+    <div class="lightbox-dialog">
+      <div class="lightbox-bar">
+        <p class="lightbox-caption" id="lightbox-caption"></p>
+        <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close figure preview">Close</button>
+      </div>
+      <img class="lightbox-img" id="lightbox-img" src="" alt="">
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      // Publication filter (All vs First-Author)
+      var filterButtons = document.querySelectorAll('.filter-btn');
+      var coauthoredBlock = document.getElementById('coauthored-block');
+      filterButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var mode = btn.getAttribute('data-filter');
+          filterButtons.forEach(function (b) {
+            var active = b === btn;
+            b.classList.toggle('is-active', active);
+            b.setAttribute('aria-pressed', active ? 'true' : 'false');
+          });
+          if (coauthoredBlock) {
+            coauthoredBlock.classList.toggle('is-hidden', mode === 'first');
+          }
+        });
+      });
+
+      // Expandable BibTeX drawers
+      document.querySelectorAll('.bib-toggle').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var id = btn.getAttribute('aria-controls');
+          var drawer = document.getElementById(id);
+          if (!drawer) return;
+          var willOpen = drawer.hidden;
+          drawer.hidden = !willOpen;
+          btn.setAttribute('aria-expanded', willOpen ? 'true' : 'false');
+        });
+      });
+
+      // Copy buttons (email & BibTeX)
+      function copyText(text, btn) {
+        if (!navigator.clipboard) return;
+        navigator.clipboard.writeText(text).then(function () {
+          var original = btn.textContent;
+          btn.textContent = 'Copied';
+          btn.classList.add('copied');
+          setTimeout(function () {
+            btn.textContent = original;
+            btn.classList.remove('copied');
+          }, 1600);
+        });
+      }
+
+      document.querySelectorAll('[data-copy]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          copyText(btn.getAttribute('data-copy'), btn);
+        });
+      });
+
+      document.querySelectorAll('[data-copy-target]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var el = document.getElementById(btn.getAttribute('data-copy-target'));
+          if (el) copyText(el.textContent, btn);
+        });
+      });
+
+      // Figure lightbox
+      var lightbox = document.getElementById('lightbox');
+      var lbImg = document.getElementById('lightbox-img');
+      var lbCaption = document.getElementById('lightbox-caption');
+      var lbClose = document.getElementById('lightbox-close');
+      var lastFocus = null;
+
+      function closeLightbox() {
+        lightbox.hidden = true;
+        lbImg.src = '';
+        if (lastFocus) lastFocus.focus();
+      }
+
+      document.querySelectorAll('.thumb-trigger').forEach(function (trigger) {
+        trigger.addEventListener('click', function () {
+          lastFocus = trigger;
+          lbImg.src = trigger.getAttribute('data-full');
+          lbImg.alt = trigger.getAttribute('data-caption') || '';
+          lbCaption.textContent = trigger.getAttribute('data-caption') || '';
+          lightbox.hidden = false;
+          lbClose.focus();
+        });
+      });
+
+      lbClose.addEventListener('click', closeLightbox);
+      lightbox.addEventListener('click', function (e) {
+        if (e.target === lightbox) closeLightbox();
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && !lightbox.hidden) closeLightbox();
+      });
+    })();
+  </script>
 </body>
 </html>
